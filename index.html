@@ -22,124 +22,221 @@
       property="og:image"
       content="https://jordanhoffart.github.io/profile.jpg"
     />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1f2328;
+        --muted: #59636e;
+        --link: #1a5fb4;
+        --rule: #d8dee4;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111418;
+          --text: #e6e9ed;
+          --muted: #9aa3ad;
+          --link: #82b1ff;
+          --rule: #2f363e;
+        }
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+        font-size: 1.0625rem;
+        line-height: 1.55;
+        margin: 0 auto;
+        max-width: 44rem;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      a {
+        color: var(--link);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.18em;
+      }
+      header {
+        align-items: center;
+        display: grid;
+        gap: 1.75rem;
+        grid-template-columns: 9.5rem 1fr;
+      }
+      header img {
+        border-radius: 50%;
+        height: auto;
+        width: 100%;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 600;
+        line-height: 1.2;
+        margin: 0;
+      }
+      .tagline {
+        color: var(--muted);
+        margin: 0.25rem 0 0.75rem;
+      }
+      .links,
+      .details {
+        margin: 0;
+      }
+      .details {
+        color: var(--muted);
+        font-size: 0.95rem;
+        margin-top: 0.25rem;
+      }
+      h2 {
+        border-bottom: 1px solid var(--rule);
+        font-size: 1.05rem;
+        font-variant: small-caps;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        margin: 2.5rem 0 1rem;
+        padding-bottom: 0.3rem;
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      li + li {
+        margin-top: 1rem;
+      }
+      .meta {
+        color: var(--muted);
+        display: block;
+        font-size: 0.95rem;
+      }
+      @media (max-width: 36rem) {
+        body {
+          padding-top: 1.5rem;
+        }
+        header {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+          text-align: center;
+        }
+        header img {
+          margin: 0 auto;
+          width: 8rem;
+        }
+      }
+    </style>
   </head>
-  <body
-    style="
-      font-family: sans-serif;
-      line-height: 1.5;
-      margin: auto;
-      max-width: 80ch;
-      padding: 1rem;
-    "
-  >
-    <h1 style="text-align: center; margin-bottom: 0; margin-top: 0">
-      Jordan N. Hoffart
-    </h1>
-
-    <p style="margin-top: 0; text-align: center">
-      Math PhD student at Texas A&amp;M University
-    </p>
-
-    <p>
-      <img
-        src="profile.jpg"
-        alt="Jordan N. Hoffart"
-        width="256"
-        height="256"
-        style="display: block; margin: auto; max-width: 100%; height: auto"
-      />
-    </p>
-
-    <p>
-      Email: <a href="mailto:jordanhoffart@tamu.edu">jordanhoffart@tamu.edu</a>
-    </p>
-
-    <p>GitHub: <a href="https://github.com/jordanhoffart">jordanhoffart</a></p>
-
-    <p>
-      ORCID:
-      <a href="https://orcid.org/0009-0003-7131-0700">0009-0003-7131-0700</a>
-    </p>
-
-    <p>
-      Office: <a href="https://maps.app.goo.gl/tnnwmzghSCfbumvU6">BLOC 502A</a>
-    </p>
-
-    <p>Advisor: <a href="https://matthiasmaier.org">Matthias S. Maier</a></p>
-
-    <p>
-      <a href="cv.pdf">Curriculum vitae</a>
-    </p>
-
-    <h2>Publications</h2>
-
-    <ul>
-      <li style="padding-bottom: 1rem">
-        Jordan Hoffart, Matthias Maier, John N. Shadid, and Ignacio Tomas,
-        <i
-          >Structure-preserving finite-element approximations of the magnetic
-          Euler–Poisson equations</i
-        >, Journal of Computational Physics 566, 115269, 2026.
-        <a href="https://doi.org/10.1016/j.jcp.2026.115269"
-          >doi:10.1016/j.jcp.2026.115269</a
-        >,
-        <a href="https://doi.org/10.48550/arXiv.2510.11808"
-          >arXiv:2510.11808 [math.NA]</a
-        >
-      </li>
-    </ul>
-
-    <h2>Talks</h2>
-
-    <ul>
-      <li style="padding-bottom: 1rem">
-        <a href="magnetic-euler-poisson-talk.pdf"
-          >Structure-preserving finite-element approximations of the magnetic
-          Euler–Poisson equations</a
-        >, SIAM Texas–Louisiana Section Meeting, University of Texas at Austin,
-        September 2025
-      </li>
-
-      <li style="padding-bottom: 1rem">
-        <a href="dg-maxwell-talk.pdf"
-          >A comparison of finite element spaces for the discontinuous Galerkin
-          approximation of the Maxwell eigenvalue problem in first-order form</a
-        >, SIAM Texas–Louisiana Section Meeting, Baylor University, October 2024
-      </li>
-
-      <li style="padding-bottom: 1rem">
-        <a href="maxwell-involution-talk.pdf"
-          >Towards an involution-preserving solver for the time-dependent
-          Maxwell equations</a
-        >, Finite Element Rodeo, Rice University, March 2024, and SIAM
-        Texas–Louisiana Section Meeting, University of Louisiana at Lafayette,
-        November 2023
-      </li>
-
-      <li style="padding-bottom: 1rem">
-        <a href="ejecta-talk.pdf">Modeling ejecta from shocked metals</a>, with
-        Julia L. Marshall, Computational Physics Student Summer Workshop, Los
-        Alamos National Laboratory, August 2023
-      </li>
-
-      <li>
-        <a href="euler-poisson-talk.pdf"
-          >Structure-preserving finite element schemes for the Euler–Poisson
-          equations</a
-        >, Finite Element Rodeo, Texas A&amp;M University, March 2023
-      </li>
-    </ul>
-
-    <h2>Posters</h2>
-
-    <ul>
-      <li>
-        <a href="euler-poisson-poster.pdf"
-          >Structure-preserving finite element schemes for the Euler–Poisson
-          equations</a
-        >, SIAM Texas–Louisiana Section Meeting, University of Houston, November
-        2022
-      </li>
-    </ul>
+  <body>
+    <header>
+      <img src="profile.jpg" alt="Jordan N. Hoffart" width="400" height="400" />
+      <div>
+        <h1>Jordan N. Hoffart</h1>
+        <p class="tagline">
+          PhD student in mathematics at Texas A&amp;M University
+        </p>
+        <p class="links">
+          <a href="mailto:jordanhoffart@tamu.edu">jordanhoffart@tamu.edu</a> ·
+          <a href="cv.pdf">CV</a> ·
+          <a href="https://github.com/jordanhoffart">GitHub</a> ·
+          <a href="https://orcid.org/0009-0003-7131-0700">ORCID</a>
+        </p>
+        <p class="details">
+          Advisor <a href="https://matthiasmaier.org">Matthias S. Maier</a> ·
+          Office
+          <a href="https://maps.app.goo.gl/tnnwmzghSCfbumvU6">BLOC 502A</a>
+        </p>
+      </div>
+    </header>
+    <main>
+      <h2>Research</h2>
+      <p>
+        I develop finite element methods for plasma models that preserve the
+        structure of the equations, such as positivity of the density and the
+        Gauss law for the magnetic field. My dissertation builds such a method
+        for the Euler–Maxwell equations. Its time step is limited only by the
+        CFL condition of the fluid, for every value of the speed of light, even
+        though plasma oscillations and electromagnetic waves can be many orders
+        of magnitude faster than the fluid.
+      </p>
+      <p>
+        I implement these methods in C++ in
+        <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, an
+        open-source high-performance finite element solver built on
+        <a href="https://www.dealii.org">deal.II</a>, where I added the
+        Euler–Poisson equations.
+      </p>
+      <h2>Publications</h2>
+      <ul>
+        <li>
+          <a href="https://doi.org/10.1016/j.jcp.2026.115269"
+            >Structure-preserving finite-element approximations of the magnetic
+            Euler–Poisson equations</a
+          ><span class="meta"
+            >With Matthias Maier, John N. Shadid and Ignacio Tomas · Journal of
+            Computational Physics 566, 115269 (2026) ·
+            <a href="https://doi.org/10.48550/arXiv.2510.11808"
+              >arXiv:2510.11808</a
+            ></span
+          >
+        </li>
+      </ul>
+      <h2>Talks</h2>
+      <ul>
+        <li>
+          <a href="magnetic-euler-poisson-talk.pdf"
+            >Structure-preserving finite-element approximations of the magnetic
+            Euler–Poisson equations</a
+          ><span class="meta"
+            >SIAM Texas–Louisiana Section Meeting · University of Texas at
+            Austin · September 2025</span
+          >
+        </li>
+        <li>
+          <a href="dg-maxwell-talk.pdf"
+            >A comparison of finite element spaces for the discontinuous
+            Galerkin approximation of the Maxwell eigenvalue problem in
+            first-order form</a
+          ><span class="meta"
+            >SIAM Texas–Louisiana Section Meeting · Baylor University · October
+            2024</span
+          >
+        </li>
+        <li>
+          <a href="maxwell-involution-talk.pdf"
+            >Towards an involution-preserving solver for the time-dependent
+            Maxwell equations</a
+          ><span class="meta"
+            >Finite Element Rodeo · Rice University · March 2024</span
+          ><span class="meta"
+            >SIAM Texas–Louisiana Section Meeting · University of Louisiana at
+            Lafayette · November 2023</span
+          >
+        </li>
+        <li>
+          <a href="ejecta-talk.pdf">Modeling ejecta from shocked metals</a
+          ><span class="meta"
+            >With Julia L. Marshall · Computational Physics Student Summer
+            Workshop · Los Alamos National Laboratory · August 2023</span
+          >
+        </li>
+        <li>
+          <a href="euler-poisson-talk.pdf"
+            >Structure-preserving finite element schemes for the Euler–Poisson
+            equations</a
+          ><span class="meta"
+            >Finite Element Rodeo · Texas A&amp;M University · March 2023</span
+          >
+        </li>
+      </ul>
+      <h2>Posters</h2>
+      <ul>
+        <li>
+          <a href="euler-poisson-poster.pdf"
+            >Structure-preserving finite element schemes for the Euler–Poisson
+            equations</a
+          ><span class="meta"
+            >SIAM Texas–Louisiana Section Meeting · University of Houston ·
+            November 2022</span
+          >
+        </li>
+      </ul>
+    </main>
   </body>
 </html>
