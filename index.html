@@ -153,23 +153,28 @@
       <p>
         Plasmas appear in fusion reactors, in particle beams, and throughout
         space. Simulating them is difficult because they combine slow fluid
-        motion with electric and magnetic effects that are many orders of
+        motion with electric and magnetic effects that can be many orders of
         magnitude faster. Many methods must resolve these fast effects with very
         small time steps, which makes simulations expensive. Some even compute a
         negative density or create magnetic monopoles. Such results break
         properties that the models guarantee.
       </p>
       <p>
-        I design methods that keep these properties. For example, the computed
-        density stays positive, and the computed magnetic field stays
-        divergence-free, so no monopoles appear. Methods like these are called
-        structure-preserving. My dissertation develops such a method for the
-        Euler–Maxwell equations. Its time step is limited only by the fluid, no
-        matter how fast the electromagnetic effects are. I implement these
-        methods in
-        <a href="https://github.com/conservation-laws/ryujin">ryujin</a> and
-        <a href="https://www.dealii.org">deal.II</a> as open-source,
-        high-performance C++ code.
+        I design methods that keep these properties. Methods like these are
+        called structure-preserving. My dissertation develops such a method for
+        the Euler–Maxwell equations. Its time step is limited only by the motion
+        of the fluid, no matter how fast the electric and magnetic effects are.
+        I implement these methods in
+        <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, which
+        is built on <a href="https://www.dealii.org">deal.II</a>, as
+        open-source, high-performance C++ code.
+      </p>
+      <p>
+        My expertise is in applied mathematics and high-performance software
+        development. The same skills apply to simulations of fluid flow,
+        electromagnetic waves, and other physical systems, and to scientific
+        software in general. I want to use them to solve technical problems in
+        any of these areas.
       </p>
 
       <h2>Publications</h2>
