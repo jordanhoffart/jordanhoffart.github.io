@@ -151,21 +151,17 @@
     <main>
       <h2>Research</h2>
       <p>
-        I develop finite element methods for plasma models that preserve the
-        structure of the equations, such as positivity of the density and the
-        Gauss law for the magnetic field. My dissertation builds such a method
-        for the Euler–Maxwell equations. Its time step is limited only by the
-        CFL condition of the fluid, for every value of the speed of light, even
-        though plasma oscillations and electromagnetic waves can be many orders
-        of magnitude faster than the fluid.
+        I design numerical methods that simulate how plasmas move under electric
+        and magnetic fields. My methods are structure-preserving, which means
+        that their solutions keep the physical properties of the true solutions.
+        For example, the computed density stays positive, and the computed
+        magnetic field stays divergence-free. My dissertation develops such a
+        method for the Euler–Maxwell equations. I implement these methods in C++
+        in the open-source high-performance solver
+        <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, which
+        is built on <a href="https://www.dealii.org">deal.II</a>.
       </p>
-      <p>
-        I implement these methods in C++ in
-        <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, an
-        open-source high-performance finite element solver built on
-        <a href="https://www.dealii.org">deal.II</a>, where I added the
-        Euler–Poisson equations.
-      </p>
+
       <h2>Publications</h2>
       <ul>
         <li>
