@@ -155,18 +155,18 @@
         space. Simulating them is difficult because they combine slow fluid
         motion with electric and magnetic effects that are many orders of
         magnitude faster. Many methods must resolve these fast effects with very
-        small time steps, which makes simulations expensive. Some can even
-        compute a negative density or create magnetic monopoles, both of which
-        the models rule out.
+        small time steps, which makes simulations expensive. Some even break
+        properties that the models guarantee. For example, they can compute a
+        negative density or create magnetic monopoles.
       </p>
       <p>
-        I design methods that keep the physical properties of the true solution.
-        For example, the computed density stays positive, and the computed
-        magnetic field stays divergence-free, so no monopoles appear. Methods
-        like these are called structure-preserving. My dissertation develops
-        such a method for the Euler–Maxwell equations. Its time step is limited
-        only by the fluid, no matter how fast the electromagnetic effects are. I
-        implement these methods in
+        I design methods that keep these properties. For example, the computed
+        density stays positive, and the computed magnetic field stays
+        divergence-free, so no monopoles appear. Methods like these are called
+        structure-preserving. My dissertation develops such a method for the
+        Euler–Maxwell equations. Its time step is limited only by the fluid, no
+        matter how fast the electromagnetic effects are. I implement these
+        methods in
         <a href="https://github.com/conservation-laws/ryujin">ryujin</a> and
         <a href="https://www.dealii.org">deal.II</a> as open-source,
         high-performance C++ code.
