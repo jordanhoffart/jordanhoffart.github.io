@@ -84,20 +84,6 @@ li + li {
   margin-top: 1rem;
 }
 
-.title {
-  font-weight: 600;
-}
-blockquote {
-  border-left: 3px solid var(--rule);
-  margin: 1rem 0 0;
-  padding-left: 1rem;
-}
-blockquote p {
-  margin: 0;
-}
-.site-nav {
-  margin: 0 0 2rem;
-}
 .meta {
   color: var(--muted);
   display: block;
