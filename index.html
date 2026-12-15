@@ -43,7 +43,13 @@
         background: var(--bg);
         color: var(--text);
         font-family:
-          Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          Arial,
+          sans-serif;
         font-size: 1.0625rem;
         line-height: 1.55;
         margin: 0 auto;
@@ -87,10 +93,10 @@
       }
       h2 {
         border-bottom: 1px solid var(--rule);
-        font-size: 1.05rem;
-        font-variant: small-caps;
+        font-size: 0.85rem;
         font-weight: 600;
-        letter-spacing: 0.06em;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
         margin: 2.5rem 0 1rem;
         padding-bottom: 0.3rem;
       }
@@ -128,9 +134,7 @@
       <img src="profile.jpg" alt="Jordan N. Hoffart" width="400" height="400" />
       <div>
         <h1>Jordan N. Hoffart</h1>
-        <p class="tagline">
-          Math PhD student at Texas A&amp;M University
-        </p>
+        <p class="tagline">Math PhD student at Texas A&amp;M University</p>
         <p class="links">
           <a href="mailto:jordanhoffart@tamu.edu">jordanhoffart@tamu.edu</a> ·
           <a href="cv.pdf">CV</a> ·
