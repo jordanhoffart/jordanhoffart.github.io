@@ -57,15 +57,15 @@
       <p>
         Plasmas appear in fusion reactors, in particle beams, and throughout
         space. Simulating them is difficult because they combine slow fluid
-        motion with electromagnetic waves that can be many orders of magnitude
-        faster. Many methods must resolve these fast electromagnetic waves with
-        very small time steps, which makes simulations expensive. Some even
+        motion with electromagnetic effects that can be many orders of magnitude
+        faster. Many methods must resolve these fast electromagnetic effects
+        with very small time steps, which makes simulations expensive. Some even
         compute a negative density or create magnetic monopoles. Such results
         break properties that the models guarantee.
       </p>
       <p>
         Methods that keep these properties are called structure-preserving. A
-        common way to step over the fast electromagnetic waves is to solve for
+        common way to step over the fast electromagnetic effects is to solve for
         the fluid and the electromagnetic fields together, in one large system
         of equations at every step. My collaborators and I split each step in
         two instead. The fluid is updated as in an ordinary fluid simulation,
