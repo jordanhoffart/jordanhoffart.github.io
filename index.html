@@ -64,18 +64,25 @@
         properties that the models guarantee.
       </p>
       <p>
-        Methods that keep these properties are called structure-preserving. My
-        dissertation develops one for the Euler–Maxwell equations. The method's
-        time step is limited only by the motion of the fluid, so it can take
-        steps many orders of magnitude larger than methods that must resolve the
-        electric and magnetic effects.
+        Methods that keep these properties are called structure-preserving. A
+        common way to step over the fast effects is to solve for the fluid and
+        the electric and magnetic effects together, in one large system of
+        equations at every step. My collaborators and I split each step in two
+        instead. The fluid is updated as in an ordinary fluid simulation, and
+        the fast effects are reduced to a single equation that costs about as
+        much to solve as that update. We prove that the combined method keeps
+        the properties of the model.
       </p>
       <p>
-        The first step was a method for the simpler magnetic Euler–Poisson
-        equations, which appeared in the Journal of Computational Physics in
-        2026. Both methods are implemented in the open-source C++ solver
+        We first built this method for the magnetic Euler–Poisson equations,
+        where the magnetic field is given. It appeared in the Journal of
+        Computational Physics in 2026, and the growth rates it computes for a
+        known plasma instability agree with theory. Its code is open source in
+        the C++ solver
         <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, which
-        is built on <a href="https://www.dealii.org">deal.II</a>.
+        is built on <a href="https://www.dealii.org">deal.II</a>. My
+        dissertation extends the method to the Euler–Maxwell equations, where
+        the magnetic field evolves too.
       </p>
 
       <h2>Teaching</h2>
