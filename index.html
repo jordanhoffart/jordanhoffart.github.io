@@ -45,41 +45,38 @@
     </header>
     <main>
       <p class="intro">
-        I am an applied mathematician. I design numerical methods for physical
-        simulations, prove that they work, and implement them in
-        high-performance software. At Texas A&amp;M University and at Los Alamos
-        National Laboratory I have worked on simulations of plasmas, fluids,
-        electromagnetic waves, and ejecta from shocked metals. I want to do the
-        same for other technical problems. I graduate in May 2027 and am looking
-        for positions in the Dallas–Fort Worth area.
+        I am an applied mathematician who designs numerical methods for physical
+        simulations, proves their mathematical properties, and implements them
+        in high-performance C++. At Texas A&amp;M University, my research
+        focuses on finite-element solvers for plasmas, fluids, and
+        electromagnetic waves. I graduate in May 2027 and am looking for
+        technical roles in the Dallas–Fort Worth area.
       </p>
       <h2>Research</h2>
       <p>
-        Plasmas appear in fusion reactors, in particle beams, and throughout
-        space. Simulating them is difficult because they combine slow fluid
-        motion with electromagnetic effects that can be many orders of magnitude
-        faster. Many methods must resolve these fast electromagnetic effects
-        with very small time steps, which makes simulations expensive. Some even
-        compute a negative density or create magnetic monopoles. Such results
-        break properties that the models guarantee.
+        Simulating plasmas in fusion reactors, particle beams, or space is
+        difficult because slow fluid motion is coupled to electromagnetic
+        effects that run orders of magnitude faster. Standard explicit solvers
+        have to take tiny time steps to resolve those waves, making simulations
+        expensive, while simpler approximations can produce unphysical negative
+        densities or magnetic monopoles.
       </p>
       <p>
-        Methods that keep these properties are called structure-preserving. A
-        common way to step over the fast electromagnetic effects is to solve one
-        large system of equations at every step, which is itself expensive. My
-        collaborators and I develop structure-preserving methods that also step
-        over these effects, but each step costs little more than a step of an
-        ordinary fluid simulation. We prove that the methods keep the properties
-        of the model.
+        Structure-preserving methods prevent those failures. Most methods that
+        can step over the fast scales do so by solving one large coupled system
+        every time step, which is expensive in its own right. My collaborators
+        and I design structure-preserving schemes that take the same large time
+        steps for little more than the cost of an ordinary fluid update, with
+        rigorous proofs that the discrete invariants hold.
       </p>
       <p>
-        We published our first such method for the simpler magnetic
-        Euler–Poisson equations in the Journal of Computational Physics in 2026.
-        Its code is open source in the C++ solver
-        <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, which
-        is built on <a href="https://www.dealii.org">deal.II</a>. My
-        dissertation extends the method to the Euler–Maxwell equations, where
-        the electric and magnetic fields both evolve with the plasma.
+        We published the first of these schemes for the magnetic Euler–Poisson
+        equations in the Journal of Computational Physics (2026), with
+        open-source C++ code in
+        <a href="https://github.com/conservation-laws/ryujin">ryujin</a> using
+        <a href="https://www.dealii.org">deal.II</a>. My dissertation extends
+        the method to the full Euler–Maxwell equations, where both the electric
+        and magnetic fields evolve alongside the plasma.
       </p>
 
       <h2>Teaching</h2>
@@ -134,13 +131,6 @@
           ><span class="meta"
             >SIAM Texas–Louisiana Section Meeting · University of Louisiana at
             Lafayette · November 2023</span
-          >
-        </li>
-        <li>
-          <a href="ejecta-talk.pdf">Modeling ejecta from shocked metals</a
-          ><span class="meta"
-            >With Julia L. Marshall · Computational Physics Student Summer
-            Workshop · Los Alamos National Laboratory · August 2023</span
           >
         </li>
         <li>
