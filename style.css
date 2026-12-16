@@ -84,6 +84,17 @@ li + li {
   margin-top: 1rem;
 }
 
+li > a:first-child {
+  color: var(--text);
+  text-decoration-color: var(--rule);
+}
+li > a:first-child:hover {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
+.intro {
+  margin: 2rem 0 0;
+}
 .meta {
   color: var(--muted);
   display: block;
@@ -101,5 +112,11 @@ li + li {
   header img {
     margin: 0 auto;
     width: 8rem;
+  }
+  .links .sep {
+    display: none;
+  }
+  .links a:first-child {
+    display: block;
   }
 }
