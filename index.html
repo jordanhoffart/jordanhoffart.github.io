@@ -65,12 +65,17 @@
       </p>
       <p>
         Methods that keep these properties are called structure-preserving. My
-        dissertation develops one for the Euler–Maxwell equations and implements
-        it in the open-source C++ solver
+        dissertation develops one for the Euler–Maxwell equations. The method's
+        time step is limited only by the motion of the fluid, so it can take
+        steps many orders of magnitude larger than methods that must resolve the
+        electric and magnetic effects.
+      </p>
+      <p>
+        The first step was a method for the simpler magnetic Euler–Poisson
+        equations, which appeared in the Journal of Computational Physics in
+        2026. Both methods are implemented in the open-source C++ solver
         <a href="https://github.com/conservation-laws/ryujin">ryujin</a>, which
-        is built on <a href="https://www.dealii.org">deal.II</a>. The method's
-        time step is limited only by the motion of the fluid, no matter how fast
-        the electric and magnetic effects are.
+        is built on <a href="https://www.dealii.org">deal.II</a>.
       </p>
 
       <h2>Teaching</h2>
